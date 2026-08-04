@@ -1,0 +1,60 @@
+.circle {
+    width: 500px;
+    height: 500px;
+    background-color: yellow;
+    border-radius: 50%;
+    position: relative;
+    left: 34%;
+    top: 15vh;
+}
+
+.mouth {
+    width: 250px;
+    height: 125px;
+    background-color: white;
+    border-bottom-left-radius: 250px;
+    border-bottom-right-radius: 250px;
+    position: absolute;
+    left: 24.5%;
+    top: 45vh;
+}
+
+.eye1 {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: white;
+    position: absolute;
+    left: 21%;
+    top: 16vh;
+}
+
+.eye2 {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: white;
+    position: absolute;
+    left: 56%;
+    top: 16vh;
+}
+
+.black1 {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: black;
+    position: absolute;
+    left: 14px;
+    top: 15px;
+}
+
+.black2 {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: black;
+    position: absolute;
+    left: 14px;
+    top: 15px;
+}
